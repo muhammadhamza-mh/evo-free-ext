@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvoHamza Free</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="ext-wrap">
+
+  <header class="ext-header">
+    <div class="ext-logo">
+      <img src="icons/icon48.png" alt="" class="ext-logo-img">
+      <span>EvoHamza <strong>Free</strong></span>
+    </div>
+    <div class="ext-badge" id="activeBadge" style="display:none"></div>
+  </header>
+
+  <nav class="tab-bar">
+    <button class="tab-btn active" data-tab="skins">🗡 Skins</button>
+    <button class="tab-btn" data-tab="pets">🐾 Pets</button>
+    <button class="tab-btn" data-tab="tombstones">🪦 Tombs</button>
+    <button class="tab-btn" data-tab="effects">✨ Effects</button>
+    <button class="tab-btn" data-tab="textures">🎨 Packs</button>
+  </nav>
+
+  <!-- SKINS TAB -->
+  <div class="tab-panel active" id="tab-skins">
+    <div class="char-row">
+      <button class="char-btn active" data-char="grimReaper">Grim Reaper</button>
+      <button class="char-btn" data-char="pumpkinGhost">Pumpkin Ghost</button>
+      <button class="char-btn" data-char="ghostlyReaper">Ghostly Reaper</button>
+      <button class="char-btn" data-char="ghost">Ghost</button>
+    </div>
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="normal">Normal</button>
+      <button class="filter-btn" data-filter="event">Event</button>
+      <button class="filter-btn" data-filter="custom">Custom</button>
+    </div>
+    <div class="source-row">
+      <label>Playing as:</label>
+      <select id="skinFrom">
+        <option value="default">Default skin</option>
+      </select>
+      <button class="clear-btn" id="clearSkin">✕ Clear</button>
+    </div>
+    <div class="skin-grid" id="skinGrid">
+      <div class="loading">Loading skins…</div>
+    </div>
+  </div>
+
+  <!-- PETS TAB -->
+  <div class="tab-panel" id="tab-pets">
+    <div class="source-row">
+      <label>My pet:</label>
+      <select id="petFrom">
+        <option value="1">Pet #1</option>
+      </select>
+      <button class="clear-btn" id="clearPet">✕ Clear</button>
+    </div>
+    <div class="pet-grid" id="petGrid">
+      <div class="loading">Loading pets…</div>
+    </div>
+  </div>
+
+  <!-- TOMBSTONES TAB -->
+  <div class="tab-panel" id="tab-tombstones">
+    <div class="source-row">
+      <label>My tombstone:</label>
+      <select id="tombFrom"></select>
+      <button class="clear-btn" id="clearTomb">✕ Clear</button>
+    </div>
+    <div class="tomb-grid" id="tombGrid">
+      <div class="loading">Loading…</div>
+    </div>
+  </div>
+
+  <!-- EFFECTS TAB -->
+  <div class="tab-panel" id="tab-effects">
+    <div class="char-row">
+      <button class="char-btn active" data-etype="evol">Evolution</button>
+      <button class="char-btn" data-etype="kill">Kill</button>
+    </div>
+    <div class="filter-row">
+      <button class="filter-btn active" data-esub="normal">Normal</button>
+      <button class="filter-btn" data-esub="custom">Custom</button>
+    </div>
+    <div class="effect-grid" id="effectGrid">
+      <div class="loading">Loading effects…</div>
+    </div>
+    <div class="source-row" id="effectSourceRow" style="margin-top:8px">
+      <label>Replace:</label>
+      <select id="effectFrom"></select>
+      <button class="clear-btn" id="clearEffect">✕ Clear</button>
+    </div>
+  </div>
+
+  <!-- TEXTURE PACKS TAB -->
+  <div class="tab-panel" id="tab-textures">
+    <p class="pack-info">All packs free — click to activate, click again to deactivate.</p>
+    <div class="pack-grid" id="packGrid">
+      <div class="loading">Loading packs…</div>
+    </div>
+  </div>
+
+  <div class="ext-footer">
+    <button class="clear-all-btn" id="clearAll">🗑 Clear All Redirects</button>
+    <span class="ext-version">v1.0.0</span>
+  </div>
+
+</div>
+<script src="tex_packs.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
